@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key>
+    <string>Bloom</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.bloom.desktop</string>
+    <key>CFBundleName</key>
+    <string>Bloom</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Bloom listens locally on-device so you can speak commands hands-free.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>Bloom uses on-device speech recognition to understand your voice commands without sending audio to the cloud.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Bloom uses Apple Events to control apps, tabs, media, and macOS system settings when you ask.</string>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>Bloom accesses your Reminders to list, complete, and delete reminders when you ask.</string>
+    <key>NSRemindersUsageDescription</key>
+    <string>Bloom accesses your Reminders to list, complete, and delete reminders when you ask.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>Bloom accesses your Calendar to read, manage, and open upcoming meetings when you ask.</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>Bloom accesses your Calendar to read, manage, and open upcoming meetings when you ask.</string>
+</dict>
+</plist>

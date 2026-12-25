@@ -1,0 +1,10 @@
+.build/
+Bloom.app/
+.DS_Store
+*.log
+output.txt
+bloom_source_dump.md
+.bloom_api_key
+.apikeys.json
+Bloom.zip
+*.dmg
