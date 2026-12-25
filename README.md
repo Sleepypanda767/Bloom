@@ -4,13 +4,19 @@ A fast, privacy-first macOS voice and desktop assistant built with Swift, SwiftU
 
 ## Install (macOS 14+, Apple Silicon)
 
-Run this one-line command in Terminal:
+### 1. Terminal One-Liner (Recommended)
+
+Run this in Terminal — it skips macOS browser quarantine warnings completely:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/Sleepypanda767/Bloom/main/install.sh | bash
 ```
 
-> **Note:** Installing via Terminal avoids macOS browser quarantine warnings. If you downloaded `Bloom.zip` manually from Releases and macOS blocks it, run `xattr -cr /Applications/Bloom.app` once and open Bloom again.
+### 2. Direct DMG Download
+
+Download [`Bloom.dmg`](https://github.com/Sleepypanda767/Bloom/releases/latest/download/Bloom.dmg), open it, and drag **Bloom** into **Applications**.
+
+> If macOS blocks the first launch because it isn't notarized, open **System Settings → Privacy & Security → Open Anyway** (or run `xattr -cr /Applications/Bloom.app` once in Terminal).
 
 ## Highlights
 
